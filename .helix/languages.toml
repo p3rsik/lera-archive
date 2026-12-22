@@ -1,0 +1,17 @@
+# Project-local Helix config; Helix merges it with its built-in languages.toml.
+# The tools come from the Nix dev shell: start `hx` from inside `nix develop`.
+
+# XML (AndroidManifest.xml, res/**/*.xml): Helix has no default XML server.
+[language-server.lemminx]
+command = "lemminx"
+
+[[language]]
+name = "xml"
+language-servers = ["lemminx"]
+
+# Kotlin: format with ktfmt in the official Kotlin style (same as Android Studio).
+# Run `:format` by hand; set auto-format = true to format on every save.
+[[language]]
+name = "kotlin"
+formatter = { command = "ktfmt", args = ["--kotlinlang-style", "-"] }
+auto-format = false

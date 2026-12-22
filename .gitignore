@@ -1,0 +1,16 @@
+# Gradle / Android build output
+.gradle/
+build/
+.kotlin/
+local.properties
+*.apk
+*.aab
+
+# IDEs
+.idea/
+*.iml
+
+# Nix
+result
+result-*
+.direnv/
